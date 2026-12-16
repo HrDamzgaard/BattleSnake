@@ -1,0 +1,2 @@
+seed,best_epoch,validation_nll,parameters,seconds
+0,25,0.5625112044620929,19716,4.832063699999992

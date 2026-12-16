@@ -1,0 +1,80 @@
+{
+  "game": {
+    "id": "workshop-example",
+    "ruleset": {
+      "name": "standard",
+      "version": "v1.2.3",
+      "settings": {}
+    },
+    "timeout": 500,
+    "source": "local"
+  },
+  "turn": 7,
+  "board": {
+    "width": 7,
+    "height": 7,
+    "food": [
+      {
+        "x": 4,
+        "y": 2
+      }
+    ],
+    "hazards": [],
+    "snakes": [
+      {
+        "id": "learner",
+        "name": "First Python Snake",
+        "health": 90,
+        "body": [
+          {
+            "x": 2,
+            "y": 2
+          },
+          {
+            "x": 2,
+            "y": 1
+          },
+          {
+            "x": 2,
+            "y": 0
+          }
+        ],
+        "head": {
+          "x": 2,
+          "y": 2
+        },
+        "length": 3,
+        "latency": "0",
+        "shout": "",
+        "squad": ""
+      }
+    ]
+  },
+  "you": {
+    "id": "learner",
+    "name": "First Python Snake",
+    "health": 90,
+    "body": [
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 0
+      }
+    ],
+    "head": {
+      "x": 2,
+      "y": 2
+    },
+    "length": 3,
+    "latency": "0",
+    "shout": "",
+    "squad": ""
+  }
+}

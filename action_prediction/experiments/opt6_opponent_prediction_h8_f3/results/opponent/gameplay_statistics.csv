@@ -1,0 +1,2 @@
+paired_games,both_win,baseline_only_win,prediction_only_win,neither_win,improved_outcomes,worsened_outcomes,unchanged_outcomes,mcnemar_exact_p_value,alpha,significant
+50,20,7,4,19,5,7,38,0.548828125,0.05,False

@@ -1,0 +1,11 @@
+Game,Seed,CNN time steps,CNN points (apples),Rule-based time steps,Rule-based points (apples),MLP time steps,MLP points (apples),Longest survival,CNN - Rule time steps,CNN - MLP time steps
+1,1000,19,2,316,53,376,59,MLP,-297,-357
+2,1001,53,8,351,55,331,51,Rule-based,-298,-278
+3,1002,7,0,258,42,240,39,Rule-based,-251,-233
+4,1003,3,0,277,46,249,43,Rule-based,-274,-246
+5,1004,29,4,323,51,316,53,Rule-based,-294,-287
+6,1005,23,5,252,42,248,44,Rule-based,-229,-225
+7,1006,4,1,317,50,351,54,MLP,-313,-347
+8,1007,47,8,214,31,395,60,MLP,-167,-348
+9,1008,15,1,322,53,263,43,Rule-based,-307,-248
+10,1009,45,8,212,31,393,60,MLP,-167,-348

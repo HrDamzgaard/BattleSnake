@@ -1,0 +1,25 @@
+{
+  "history": 32,
+  "future": 3,
+  "features": [
+    "head_x",
+    "head_y",
+    "food_dx",
+    "food_dy",
+    "health",
+    "length",
+    "safe_up",
+    "safe_down",
+    "safe_left",
+    "safe_right"
+  ],
+  "actions": [
+    "up",
+    "down",
+    "left",
+    "right"
+  ],
+  "split_seed": 42,
+  "recording_sha256": "e158ee0d4bd471539f44e965ed7bdca32e882cadae95ccfd1e30cca32242bd91",
+  "dataset_sha256": "62b2e5d612220230ed4964a2ce3b73374070bba193cd5652f578a59218d97ca3"
+}

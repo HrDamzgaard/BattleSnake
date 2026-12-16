@@ -1,0 +1,5 @@
+model,training_seed,reward,steps,apples,truncated
+Q-learning,0,12.596100000000005,103.87,14.48,0.0
+Q-learning,1,11.666400000000008,109.98,13.62,0.0
+Q-learning,2,11.589000000000006,96.51,13.41,0.0
+Random,-1,-1.0062000000000002,4.65,0.03,0.0

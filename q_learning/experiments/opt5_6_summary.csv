@@ -1,0 +1,3 @@
+experiment,states,q_values,encoding_version,reward_mean,reward_std,apples_mean,apples_std,steps_mean,steps_std,truncated_mean,truncated_std
+opt5_health,432,1728,safe4_food_direction2_health_v2,12.896099999999999,0.561958325856999,14.586666666666666,0.5877357682950164,84.64333333333333,3.1718816707647397,0.0,0.0
+opt6_project_features,6480,25920,safe4_food_health_distance_space_v3,13.0779,0.602742142213399,14.836666666666666,0.5720431219176861,91.71333333333332,3.92556153095749,0.0,0.0
